@@ -1,0 +1,60 @@
+{
+  "records": 6689,
+  "checks": {
+    "missing_field_rows": 0,
+    "duplicate_example_ids": 0,
+    "duplicate_rows": 0,
+    "replay_checked": 6689,
+    "replay_failures": 0,
+    "label_mismatches": 0,
+    "final_not_success": 0,
+    "split_leaks": 0
+  },
+  "by_category": {
+    "none": 1034,
+    "syntax_error": 1034,
+    "schema_error": 1034,
+    "type_error": 1034,
+    "timeout": 985,
+    "incomplete_result": 985,
+    "logical_error": 583
+  },
+  "by_split": {
+    "train": 4873,
+    "test": 1252,
+    "validation": 564
+  },
+  "by_split_category": {
+    "train": {
+      "none": 758,
+      "syntax_error": 758,
+      "schema_error": 758,
+      "type_error": 758,
+      "timeout": 715,
+      "incomplete_result": 715,
+      "logical_error": 411
+    },
+    "test": {
+      "none": 190,
+      "syntax_error": 190,
+      "schema_error": 190,
+      "type_error": 190,
+      "timeout": 184,
+      "incomplete_result": 184,
+      "logical_error": 124
+    },
+    "validation": {
+      "none": 86,
+      "syntax_error": 86,
+      "schema_error": 86,
+      "type_error": 86,
+      "timeout": 86,
+      "incomplete_result": 86,
+      "logical_error": 48
+    }
+  },
+  "category_balance_ratio": 0.564,
+  "unique_databases": 20,
+  "split_leaked_dbs": {},
+  "problems": []
+}

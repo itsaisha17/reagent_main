@@ -1,0 +1,64 @@
+{
+  "records": 6689,
+  "unique_databases": 20,
+  "unique_questions": 1034,
+  "by_category": {
+    "none": 1034,
+    "syntax_error": 1034,
+    "schema_error": 1034,
+    "type_error": 1034,
+    "timeout": 985,
+    "incomplete_result": 985,
+    "logical_error": 583
+  },
+  "by_split": {
+    "train": 4873,
+    "test": 1252,
+    "validation": 564
+  },
+  "by_split_category": {
+    "train": {
+      "none": 758,
+      "syntax_error": 758,
+      "schema_error": 758,
+      "type_error": 758,
+      "timeout": 715,
+      "incomplete_result": 715,
+      "logical_error": 411
+    },
+    "test": {
+      "none": 190,
+      "syntax_error": 190,
+      "schema_error": 190,
+      "type_error": 190,
+      "timeout": 184,
+      "incomplete_result": 184,
+      "logical_error": 124
+    },
+    "validation": {
+      "none": 86,
+      "syntax_error": 86,
+      "schema_error": 86,
+      "type_error": 86,
+      "timeout": 86,
+      "incomplete_result": 86,
+      "logical_error": 48
+    }
+  },
+  "by_error_class": {
+    "none": 2602,
+    "OperationalError": 3053,
+    "IntegrityError": 1034
+  },
+  "by_recovery_action": {
+    "none": 1034,
+    "fix_syntax": 1034,
+    "correct_table_name": 1034,
+    "fix_type_mismatch": 1034,
+    "rewrite_efficient_query": 985,
+    "remove_result_truncation": 985,
+    "fix_aggregate_function": 143,
+    "restore_comparison_operator": 121,
+    "restore_filter_clause": 319
+  }
+}

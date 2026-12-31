@@ -1,0 +1,19 @@
+{
+  "records": 6689,
+  "questions_in": 1034,
+  "unique_dbs": 20,
+  "by_category": {
+    "none": 1034,
+    "syntax_error": 1034,
+    "schema_error": 1034,
+    "type_error": 1034,
+    "timeout": 985,
+    "incomplete_result": 985,
+    "logical_error": 583
+  },
+  "build_stats": {
+    "processed": 1034,
+    "skipped_gold_failed": 0,
+    "skipped_dup": 0
+  }
+}
